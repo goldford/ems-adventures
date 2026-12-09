@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="48" viewBox="0 0 64 48">
+<g stroke="#2b2238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M17.5 30 Q7 30.5 7 19.5 Q7 9.5 13 9 Q16.5 9 15.8 12.3 Q11.2 12.8 11.2 19.5 Q11.2 25.8 18 26" fill="#26262c"/>
+<path d="M8.6 22 Q8.3 13.5 12 11" fill="none" stroke="#4a4a60" stroke-width="1.5"/>
+<path d="M17.5 32 L17.5 43.5 Q20.2 45.6 23 43.5 L23 32 Z" fill="#1d1d22"/>
+<path d="M37.5 32 L37.5 43.5 Q40.2 45.6 43 43.5 L43 32 Z" fill="#1d1d22"/>
+<ellipse cx="32" cy="29" rx="16.5" ry="8" fill="#26262c"/>
+<path d="M23.5 33 L23.5 44 Q26.3 46 29 44 L29 33 Z" fill="#26262c"/>
+<path d="M44 32 L44 44 Q46.8 46 49.5 44 L49.5 32 Z" fill="#26262c"/>
+<path d="M19 26 A15 6.4 0 0 1 41 23.2" fill="none" stroke="#4a4a60" stroke-width="1.6"/>
+<path d="M19 26 Q24.5 26.5 25.6 33" fill="none" stroke="#4a4a60" stroke-width="1.4"/>
+<path d="M27.5 35 L27.5 42 M48 34 L48 42" fill="none" stroke="#4a4a60" stroke-width="1.2"/>
+<path d="M41 14 L41.5 3 L48.5 9.5 Z M54 9.5 L60 3 L60.5 14 Z" fill="#26262c"/>
+<path d="M43.3 9.8 L43.8 6.3 L46.5 9 Z M56.5 9 L58.6 6.3 L58.6 10.2 Z" fill="#e88aa6" stroke="none"/>
+<ellipse cx="50.5" cy="18.5" rx="10.5" ry="9.2" fill="#26262c"/>
+<path d="M42.3 15 A8.8 7.6 0 0 1 58.7 15" fill="none" stroke="#4a4a60" stroke-width="1.6"/>
+
+<ellipse cx="46.6" cy="17.2" rx="2.3" ry="2.6" fill="#6fdc3c" stroke-width="1.2"/>
+<ellipse cx="46.800000000000004" cy="17.3" rx="0.8" ry="1.9" fill="#2b2238" stroke="none"/>
+<circle cx="47.5" cy="16.3" r="0.7" fill="#fff" stroke="none"/>
+
+<ellipse cx="55.4" cy="17.2" rx="2.3" ry="2.6" fill="#6fdc3c" stroke-width="1.2"/>
+<ellipse cx="55.6" cy="17.3" rx="0.8" ry="1.9" fill="#2b2238" stroke="none"/>
+<circle cx="56.3" cy="16.3" r="0.7" fill="#fff" stroke="none"/>
+<path d="M49.6 20.8 L52.4 20.8 L51 22.4 Z" fill="#f08aa0" stroke="none"/>
+<path d="M51 22.4 Q49.8 24.3 48.4 23.6 M51 22.4 Q52.2 24.3 53.6 23.6" fill="none" stroke="#9a9ab2" stroke-width="1.1"/>
+<path d="M44.5 21.5 L38.5 20.5 M44.5 23 L39 24 M57 21.5 L63 20.5 M57 23 L62.5 24" fill="none" stroke="#9a9ab2" stroke-width="0.9"/>
+</g>
+</svg>

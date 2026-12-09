@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480">
+<g stroke="#141a33" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(200 352)">
+<ellipse cx="-72" cy="92" rx="50" ry="30" fill="#7fb0e6"/>
+<ellipse cx="72" cy="92" rx="50" ry="30" fill="#7fb0e6"/>
+<path d="M-100 96 Q-96 106 -88 110 M-76 100 Q-74 110 -66 114 M100 96 Q96 106 88 110 M76 100 Q74 110 66 114" fill="none" stroke-width="3.5"/>
+<ellipse cx="0" cy="-20" rx="145" ry="128" fill="#b8dcff"/>
+<ellipse cx="0" cy="8" rx="92" ry="80" fill="#e3f2ff" stroke="none"/>
+<path d="M95 -110 Q160 -30 105 62 Q70 100 20 104 Q120 40 95 -110 Z" fill="#7fb0e6" stroke="none" opacity="0.7"/>
+<path d="M-120 -100 Q-172 -20 -134 58" fill="none" stroke="#141a33" stroke-width="66"/>
+<path d="M-120 -100 Q-172 -20 -134 58" fill="none" stroke="#b8dcff" stroke-width="56"/>
+<path d="M120 -100 Q172 -20 134 58" fill="none" stroke="#141a33" stroke-width="66"/>
+<path d="M120 -100 Q172 -20 134 58" fill="none" stroke="#b8dcff" stroke-width="56"/>
+<circle cx="-130" cy="70" r="32" fill="#b8dcff"/>
+<circle cx="130" cy="70" r="32" fill="#b8dcff"/>
+<path d="M-148 62 Q-140 54 -132 62 M132 62 Q140 54 148 62" fill="none" stroke-width="3.5"/>
+<circle cx="-97" cy="-212" r="23" fill="#b8dcff"/>
+<circle cx="97" cy="-212" r="23" fill="#b8dcff"/>
+<circle cx="-103" cy="-212" r="11" fill="#f5a3c7" stroke="none"/>
+<circle cx="103" cy="-212" r="11" fill="#f5a3c7" stroke="none"/>
+<circle cx="0" cy="-195" r="95" fill="#b8dcff"/>
+<path d="M60 -268 Q115 -205 62 -128 Q40 -106 10 -102 Q90 -170 60 -268 Z" fill="#7fb0e6" stroke="none" opacity="0.7"/>
+<ellipse cx="-48" cy="-250" rx="22" ry="12" fill="#e3f2ff" stroke="none" transform="rotate(-30 -48 -250)"/>
+<path d="M-70 -255.3 L-56 -295.3 L-42 -255.3 Z M42 -255.3 L56 -295.3 L70 -255.3 Z M-42 -263.7 L-28 -319.7 L-14 -263.7 Z M14 -263.7 L28 -319.7 L42 -263.7 Z M-14 -266.5 L0 -344.5 L14 -266.5 Z" fill="#b4e0ff"/>
+<path d="M-28 -262 L-28 -310 M0 -266 L0 -330 M28 -262 L28 -310" fill="none" stroke="#eef9ff" stroke-width="3.5"/>
+<path d="M-72 -255 Q0 -290 72 -255 L68 -238 Q0 -272 -68 -238 Z" fill="#eef9ff"/>
+<path d="M0 -270 L7 -261 L0 -252 L-7 -261 Z" fill="#f2c14e" stroke-width="2.5"/>
+</g>
+</g>
+</svg>
